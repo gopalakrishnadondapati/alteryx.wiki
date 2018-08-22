@@ -13,7 +13,10 @@ Specify the on which fields perform the operation.
 3.Remove the Unwanted characters
 
 --Leading and trailing spaces 
- --Letters,Numbers,Punctuations                                                                                                                               
+
+--Letters,Numbers,Punctuations      
+
+                                                                                                                         
 4.Modify the string case 
 
 uppercase,lowercase,Titlecase.
