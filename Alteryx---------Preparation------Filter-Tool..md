@@ -10,6 +10,9 @@ Here select type of filter
 
 Here based on the datatype there is available different filter operations.
 
+-- Custom Filter  --To build the more complex expression on different fields.
+
+
 
 [Filter tool](https://help.alteryx.com/current/Filter.htm?tocpath=Tools%7CTool%20Categories%7CPreparation%7C_____4)
 
